@@ -1,0 +1,9 @@
+{
+  "name": "reviewgold-public",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free Competitor 1-Star Review Gold-Miner & Conversion Rewrite Studio for Shopify & Amazon Sellers.",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
